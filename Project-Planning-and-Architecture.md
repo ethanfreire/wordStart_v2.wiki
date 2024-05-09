@@ -1,4 +1,3 @@
-# Define the project scope, goals, and requirements.
 ## Project Scope
 * Develop a web application that helps users improve their vocabulary.
 * Users can search for a word and view its definition, synonyms, pronunciation, and usage examples.
@@ -85,5 +84,25 @@ A maintenance plan should be established for ongoing support, bug fixes, and upd
 
 
 # Identify the high-level architecture and design of the system.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Determine the technology stack and tools to be used for the frontend, backend, and database.
+* The frontend will use React JS
+* The backend will use Java Spring Boot
+* The database will use PostgreSQL
+
 # Create a project roadmap and break it down into smaller, manageable tasks.
