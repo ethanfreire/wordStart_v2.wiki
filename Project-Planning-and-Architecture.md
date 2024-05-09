@@ -83,26 +83,15 @@ The app should be well-documented, including code comments, API documentation, a
 A maintenance plan should be established for ongoing support, bug fixes, and updates.
 
 
-# Identify the high-level architecture and design of the system.
+# High-level architecture and design of the system.
 
 
+# Technology stack and tools 
+* Frontend 
+React JS
+* Backend 
+Java Spring Boot
+* Database
+PostgreSQL
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Determine the technology stack and tools to be used for the frontend, backend, and database.
-* The frontend will use React JS
-* The backend will use Java Spring Boot
-* The database will use PostgreSQL
-
-# Create a project roadmap and break it down into smaller, manageable tasks.
+# Project Roadmap
