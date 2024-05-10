@@ -82,16 +82,3 @@ Error handling should be implemented for edge cases and unexpected scenarios.
 The app should be well-documented, including code comments, API documentation, and user guides.
 A maintenance plan should be established for ongoing support, bug fixes, and updates.
 
-
-# High-level architecture and design of the system.
-
-
-# Technology stack and tools 
-* Frontend 
-React JS
-* Backend 
-Java Spring Boot
-* Database
-PostgreSQL
-
-# Project Roadmap
